@@ -24,7 +24,7 @@ function Navbar() {
   return (
     <nav className="navbar navbar-expand-lg navbar-dark bg-dark px-3">
       <NavLink className="navbar-brand text-warning fw-bold" to="/">
-        CHARMTHEORY
+        CHARM THEORY
       </NavLink>
 
       {/* Mobile toggle */}
