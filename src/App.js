@@ -9,10 +9,21 @@ import Getjewellery from './components/Getjewellery';
 import Signup from './components/Signup';
 import Signin from './components/Signin';
 import Mpesapayment from './components/Mpesapayment';
+import Carousel from './components/Carousel';
+import Navbar from './components/Navbar';
+
 
 function App() {
   return (
     <Router>
+
+     {/* collapsed the entire navbar into a component */}
+      <Navbar/>
+ 
+    
+    {/* CAROUSEL */}
+      <Carousel/>
+
      <header>
       <div>
         <Link to="#" className='title'>CharmTheory</Link>
@@ -37,6 +48,7 @@ function App() {
         <Route path='/addjewellery' element={<Addjewellery/>}/>
         <Route path='/' element={<Getjewellery/>}/>
         <Route path='/makepayment' element={<Mpesapayment/>}/>
+
        
       </Routes>
       <footer className='emo-footer'>
